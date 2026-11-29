@@ -149,9 +149,8 @@ MonoBehaviour:
   renderer: {fileID: 7169262394431922764}
   allDrops: 0
   drops:
-  - wires
-  - fan
-  - battery
+  - gold
+  - metal
   DamageColor: {r: 1, g: 0, b: 0, a: 1}
   boss: 0
   floatDist: 3
