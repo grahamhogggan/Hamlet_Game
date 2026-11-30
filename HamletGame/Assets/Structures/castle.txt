@@ -498,6 +498,17 @@
 "2/10/8/place: stone/90","3/10/8/place: stone/90","4/10/8/place: stone/90","5/10/8/place: stone/90",
 "2/10/9/place: stone/90","5/10/9/place: stone/90",
 "2/10/10/place: stone/90","5/10/10/place: stone/90",
-"2/10/11/place: stone/90","3/10/11/place: stone/90","4/10/11/place: stone/90","5/10/11/place: stone/90"
+"2/10/11/place: stone/90","3/10/11/place: stone/90","4/10/11/place: stone/90","5/10/11/place: stone/90",
 
+"-11/1/-37/place: gold/90","-10/1/-37/place: gold/90","-9/1/-37/place: gold/90",
+"-11/1/-36/place: gold/90","-10/1/-36/place: gold/90","-9/1/-36/place: gold/90",
+"-11/1/-35/place: gold/90","-10/1/-35/place: gold/90","-9/1/-35/place: gold/90",
+"-11/2/-36/place: gold/90","-10/2/-36/place: gold/90",
+"-10/3/-36/place: gold/90",
+
+"8/1/8/place: metal/90","9/1/8/place: metal/90","10/1/8/place: metal/90",
+"8/1/9/place: metal/90","9/1/9/place: metal/90","10/1/9/place: metal/90",
+"8/1/10/place: metal/90","9/1/10/place: metal/90","10/1/10/place: metal/90",
+"9/2/8/place: metal/90","9/2/9/place: metal/90",
+"9/3/9/place: metal/90"
 ],"exposed":true}
