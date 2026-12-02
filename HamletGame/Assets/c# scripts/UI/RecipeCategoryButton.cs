@@ -18,11 +18,11 @@ public class RecipeCategoryButton : MonoBehaviour
     {
         if(category == RecipeDisplayManager.category)
         {
-            img.color = new Color(0.2122f,1,0.5441f);
+            img.color = new Color(0.8f,0.8f,0.8f);
         }
         else
         {
-             img.color = new Color(0.6289f,1,0.5896f);
+             img.color = new Color(0.7f,0.7f,0.7f);
         }
     }
 }

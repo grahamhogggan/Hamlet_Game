@@ -86,8 +86,8 @@ public class RecipeDisplay : MonoBehaviour
         }
         else
         {
-            buttonText.color = Color.red;
-            CraftText.color = Color.red;
+            buttonText.color = Color.black;
+            CraftText.color = Color.black;
         }
         string itemCrafting = dat[1].Split("/")[0];
         RecipeNameText.text = itemCrafting;
