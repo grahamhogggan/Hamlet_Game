@@ -46,6 +46,10 @@ public class CraftingManager : MonoBehaviour
         {"quantum extractor","This extractor is super fast, but requires a steady stream of qubits output from another exractor to run properly"},
         {"grenade","Grenades explode immediately upon placement, shooting shrapnel that can deal damage to enemies nearby"},
         {"campfire","Campfires provide excellent light and healing, provided they receive a steady supply of wood"},
+        {"poison sword","More powerful sword laced with toxins"},
+
+        {"dagger","Fast attacking dagger for combat"},
+
     };
     // Start is called before the first frame update
     void Start()
@@ -213,7 +217,7 @@ public class CraftingManager : MonoBehaviour
         AddRecipe("metal,metal,metal", "beam/2", "basics,tools,machines");
         AddRecipe("beam,beam,beam,beam", "truss/1", "construction");
         AddRecipe("beam,metal,stick", "sword/1", "tools,basics");
-        //AddRecipe("metal,stick,wires", "torch/2", "basics,tools"); // Need to make new torch recipe
+        AddRecipe("beam,stick", "dagger/1", "tools,basics");
         AddRecipe("coal,stick", "torch/2", "basics,tools");
         AddRecipe("blue shroom,metal,shroom", "wires/1", "basics,machines", 4);
         //AddRecipe("gold,metal,wires,wires", "processor/1", "machines"); // Removing processors and other electrical parts

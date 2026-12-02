@@ -9580,7 +9580,7 @@ PrefabInstance:
     - target: {fileID: 1401238848640861479, guid: 45a50af9425d503448c7219d7cc6ce8b,
         type: 3}
       propertyPath: instanceBlocks.Array.size
-      value: 42
+      value: 43
       objectReference: {fileID: 0}
     - target: {fileID: 1401238848640861479, guid: 45a50af9425d503448c7219d7cc6ce8b,
         type: 3}
@@ -9748,7 +9748,7 @@ PrefabInstance:
         type: 3}
       propertyPath: instanceBlocks.Array.data[42]
       value: 
-      objectReference: {fileID: 3189495928652548006, guid: 49ff0a32e88f24f478516efb5842b00c,
+      objectReference: {fileID: 3189495928652548006, guid: b089f41beed2ba240a91b9e332a20ecc,
         type: 3}
     - target: {fileID: 1401238848640861479, guid: 45a50af9425d503448c7219d7cc6ce8b,
         type: 3}
@@ -9823,7 +9823,7 @@ PrefabInstance:
     - target: {fileID: 3415576590464986513, guid: 45a50af9425d503448c7219d7cc6ce8b,
         type: 3}
       propertyPath: blockPreviews.Array.size
-      value: 34
+      value: 35
       objectReference: {fileID: 0}
     - target: {fileID: 3415576590464986513, guid: 45a50af9425d503448c7219d7cc6ce8b,
         type: 3}
@@ -9865,7 +9865,8 @@ PrefabInstance:
         type: 3}
       propertyPath: blockPreviews.Array.data[34]
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 21300000, guid: fdadbd817cbcbb349a5b88d7ee849904,
+        type: 3}
     - target: {fileID: 3645538911739040846, guid: 45a50af9425d503448c7219d7cc6ce8b,
         type: 3}
       propertyPath: jump
