@@ -1,11 +1,6 @@
-1. Add Elsinore Castle to Elsinore level
 - only spawn enemies inside castle?
-- have some good items inside castle
-3. Add more  hamlet-themed blocks
 - Poison sword needs image
 - poison vial needs image
 - coal needs a new image
 6. Replace cutscenes with hamlet themed cutscenes. 
 - one at start, one after beating main level, or just delete them
-7. Decide what to do with old energy mechanic?
-- could just remove, or could rename to something more relevant
