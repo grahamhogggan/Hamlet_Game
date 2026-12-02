@@ -23,12 +23,12 @@ public class ScoreDisplay : MonoBehaviour
     {
         if(newLine)
         {
-        text.text ="Score: "+ScoreManager.GetScore()+"\nEnergy: "+ScoreManager.GetActiveScore();
+        text.text ="Madness: "+ScoreManager.GetScore()+"\nSanity: "+ScoreManager.GetActiveScore();
 
         }
         else
         {
-         text.text ="Score: "+ScoreManager.GetScore()+"   Energy: "+ScoreManager.GetActiveScore();
+         text.text ="Madness: "+ScoreManager.GetScore()+"   Sanity: "+ScoreManager.GetActiveScore();
         }
     }
     public static void UpdateHighScores()

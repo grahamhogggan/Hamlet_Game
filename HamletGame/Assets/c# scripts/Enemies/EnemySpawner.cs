@@ -24,7 +24,7 @@ public class EnemySpawner : MonoBehaviour
         if(Overlord.IsNight())
         {
             spawnDelay += Time.deltaTime;
-            if(spawnDelay > spawnRate)
+            if(spawnDelay > spawnRate-Mathf.Min(ScoreManager.GetScore()/100,4))
             {
                 spawnDelay = 0;
                 Spawn();
