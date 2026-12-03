@@ -4396,12 +4396,12 @@ AudioSource:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 481109886}
-  m_Enabled: 0
+  m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 8300000, guid: 154167113bf2a9f4696d8431a8bcd850, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.413
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -4507,25 +4507,16 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 481109886}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 43832148c9e490a4180f9686f980d7cc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   profiles:
   - tracks:
-    - {fileID: 8300000, guid: 3e58bf99d20b9cc4492b1870c7186188, type: 3}
-    - {fileID: 8300000, guid: ff6c6aeb0af742f4192cbbb6b319b6fe, type: 3}
-    - {fileID: 8300000, guid: 154167113bf2a9f4696d8431a8bcd850, type: 3}
-    - {fileID: 8300000, guid: f953db1a8fe995845923c04f519af144, type: 3}
-    - {fileID: 8300000, guid: 62a7f1347b67d524fb137faf5ac6b172, type: 3}
+    - {fileID: 8300000, guid: ff77aba2a4cccf9419f8c772ed175847, type: 3}
   - tracks:
-    - {fileID: 8300000, guid: 154167113bf2a9f4696d8431a8bcd850, type: 3}
-    - {fileID: 8300000, guid: ff6c6aeb0af742f4192cbbb6b319b6fe, type: 3}
-    - {fileID: 8300000, guid: f953db1a8fe995845923c04f519af144, type: 3}
-    - {fileID: 8300000, guid: 57dc72509317b7a47a281cbfc2921e78, type: 3}
-    - {fileID: 8300000, guid: 5d0ff7c9d5d261f49ad8b4b0a896903f, type: 3}
-    - {fileID: 8300000, guid: 62a7f1347b67d524fb137faf5ac6b172, type: 3}
+    - {fileID: 8300000, guid: b46ce0f4faa7a3a4da8235d1119dcf99, type: 3}
   - tracks:
     - {fileID: 8300000, guid: f953db1a8fe995845923c04f519af144, type: 3}
     - {fileID: 8300000, guid: ff6c6aeb0af742f4192cbbb6b319b6fe, type: 3}
