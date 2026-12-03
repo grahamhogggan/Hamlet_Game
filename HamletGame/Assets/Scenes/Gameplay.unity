@@ -4396,7 +4396,7 @@ AudioSource:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 481109886}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 8300000, guid: 154167113bf2a9f4696d8431a8bcd850, type: 3}
@@ -4507,7 +4507,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 481109886}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 43832148c9e490a4180f9686f980d7cc, type: 3}
   m_Name: 
@@ -9810,6 +9810,11 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 3189495928652548006, guid: 49ff0a32e88f24f478516efb5842b00c,
         type: 3}
+    - target: {fileID: 2112978673709288381, guid: 45a50af9425d503448c7219d7cc6ce8b,
+        type: 3}
+      propertyPath: m_audioClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 2a11fd7c51817b24fbd4944ba9a4e942, type: 3}
     - target: {fileID: 2650517313485936893, guid: 45a50af9425d503448c7219d7cc6ce8b,
         type: 3}
       propertyPath: m_audioClip
