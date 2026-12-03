@@ -152,7 +152,7 @@ public class Tutorial : MonoBehaviour
         }
         else if (PersistentData.tutorialStep == 16)
         {
-            writer.SetTarget("You may have noticed the energy you've been gathering by mining and fighting. This can be used to unlock upgrades in your inventory");
+            writer.SetTarget("You may have noticed the sanity you've been increasing by mining and fighting. This can be used to unlock upgrades in your inventory");
             PersistentData.tutorialStep = 17;
         }
         else if (PersistentData.tutorialStep == 17)

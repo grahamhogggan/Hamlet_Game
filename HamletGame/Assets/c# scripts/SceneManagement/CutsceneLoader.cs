@@ -15,7 +15,7 @@ public class CutsceneLoader : MonoBehaviour
         else if(PersistentData.SceneToPlay ==1 )
         {
             PersistentData.SceneToPlay =0;
-            SceneManager.LoadScene(4);
+            SceneManager.LoadScene(3);
         }
         else if(PersistentData.SceneToPlay!=0)
         {

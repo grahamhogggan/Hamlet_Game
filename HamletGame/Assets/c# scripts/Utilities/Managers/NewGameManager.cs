@@ -24,7 +24,7 @@ public class NewGameManager : MonoBehaviour
             }
             else
             {
-                newGameButtons[i].SetActive(false);
+                newGameButtons[i].SetActive(true);
             }
             highScoreTexts[i].text = "High Score:\n"+PersistentData.highScores[i];
         }
